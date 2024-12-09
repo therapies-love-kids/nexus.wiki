@@ -5,7 +5,7 @@
 | Nome                   | Tipo (Java)  |
 | ---------------------- | ------------ |
 | ID                     | Int          |
-| Sexo                   | String       |
+| Sexo                   | Char         |
 | Data de nascimento     | LocalDate    |
 | Local de nascimento    | String       |
 | Certidão de nascimento | String       |
@@ -17,26 +17,28 @@
 
 ## Representante
 
-- ID
-- Nome
-- CPF
-- RG
-- Contatos
+| Nome     | Tipo (Java)  |
+| -------- | ------------ |
+| ID       | Int          |
+| Nome     | String       |
+| CPF      | String       |
+| RG       | String       |
+| Contatos | List<String> |
 
 ## Vínculo
 
-- ID (Paciente)
-  - Número
-- ID (Representante)
-  - Número
-- Tipo
-  - 'M' para mãe, 'P' para pai ou 'O' outro
+| Nome                   | Tipo (Java)  |
+| ---------------------- | ------------ |
+| ID_Paciente            | Int          |
+| ID_Representante       | Int          |
+| Tipo                   | Char         |
 
 ## Contrato
 
-- ID
-- ID (Paciente)
-- ID (Representante)
+| Nome                   | Tipo (Java)  |
+| ---------------------- | ------------ |
+| ID                     | Int          |
+| ID_Paciente            | Int          |
+| ID_Representante       | Int          |# 
 
 ![diagramas-nexus drawio](https://github.com/user-attachments/assets/82f7b886-8438-4fe3-b39f-1a051d31def2)
-
