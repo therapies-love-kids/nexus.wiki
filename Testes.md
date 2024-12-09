@@ -23,7 +23,7 @@
 | Nome     | String       |
 | CPF      | String       |
 | RG       | String       |
-| Contatos | List<String> |
+| Contatos | String       |
 
 ## Vínculo
 
