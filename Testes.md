@@ -1,4 +1,4 @@
-# Atributos
+# Entidades
 
 ## Paciente
 
