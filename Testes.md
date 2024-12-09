@@ -2,15 +2,18 @@
 
 ## Paciente
 
-- ID
-- Nome
-- Sexo
-  - 'M' para masculino e 'F' para feminino
-- Data de nascimento
-- Local de nascimento
-- Certidão de nascimento
-- Endereço
-- Anotações
+| Nome                   | Tipo (Java)  |
+| ---------------------- | ------------ |
+| ID                     | Int          |
+| Sexo                   | String       |
+| Data de nascimento     | LocalDate    |
+| Local de nascimento    | String       |
+| Certidão de nascimento | String       |
+| Idade                  | Int          |
+| Endereço               | String       |
+| Convênio               | String       |
+| Número do convênio     | String       |
+| Anotações              | String       |
 
 ## Representante
 
