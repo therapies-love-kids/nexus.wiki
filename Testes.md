@@ -2,43 +2,44 @@
 
 ## Paciente
 
-| Nome                   | Tipo (Java)  |
-| ---------------------- | ------------ |
-| ID                     | Int          |
-| Sexo                   | Char         |
-| Data de nascimento     | LocalDate    |
-| Local de nascimento    | String       |
-| Certidão de nascimento | String       |
-| Endereço               | String       |
-| Convênio               | String       |
-| Número do convênio     | String       |
-| Anotações              | String       |
-| Observações            | String       |
+Nome                   | Tipo (Java)  | Descrição
+---------------------- | ------------ | ----------
+id                     | Int          | 
+sexo                   | Char         |
+data_nascimento        | LocalDate    |
+local_nascimento       | String       |
+certidao_nascimento    | String       |
+cpf                    | String       |
+endereco               | String       |
+convenio               | String       |
+numero_convenio        | String       |
+anotacoes              | String       | Outras informações relevantes sobre o paciente vindas de fora
+observacoes            | String       | Outras informações relevantes sobre o paciente vindas de dentro
 
 ## Representante
 
 | Nome     | Tipo (Java)  |
 | -------- | ------------ |
-| ID       | Int          |
-| Nome     | String       |
-| CPF      | String       |
-| RG       | String       |
-| Contatos | String       |
+| id       | Int          |
+| nome     | String       |
+| cpf      | String       |
+| rg       | String       |
+| contatos | String       |
 
 ## Vínculo
 
 | Nome                   | Tipo (Java)  |
 | ---------------------- | ------------ |
-| ID_Paciente            | Int          |
-| ID_Representante       | Int          |
-| Tipo                   | Char         |
+| paciente_id            | Int          |
+| representante_id       | Int          |
+| tipo                   | Char         |
 
 ## Contrato
 
 | Nome                   | Tipo (Java)  |
 | ---------------------- | ------------ |
-| ID                     | Int          |
-| ID_Paciente            | Int          |
-| ID_Representante       | Int          |# 
+| id                     | Int          |
+| paciente_id            | Int          |
+| representante_id       | Int          |
 
 ![diagramas-nexus drawio](https://github.com/user-attachments/assets/82f7b886-8438-4fe3-b39f-1a051d31def2)
