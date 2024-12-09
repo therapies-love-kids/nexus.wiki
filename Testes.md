@@ -9,7 +9,6 @@
 | Data de nascimento     | LocalDate    |
 | Local de nascimento    | String       |
 | Certidão de nascimento | String       |
-| Idade                  | Int          |
 | Endereço               | String       |
 | Convênio               | String       |
 | Número do convênio     | String       |
