@@ -35,4 +35,5 @@
 - ID (Paciente)
 - ID (Representante)
 
-![diagramas-nexus drawio(1)](https://github.com/user-attachments/assets/d7f05240-b34f-4449-a33d-8615e7e590a7)
+![diagramas-nexus drawio](https://github.com/user-attachments/assets/82f7b886-8438-4fe3-b39f-1a051d31def2)
+
