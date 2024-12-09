@@ -1,5 +1,7 @@
 # Atributos
 
+## Paciente
+
 - ID
 - Nome
 - Sexo
@@ -9,16 +11,9 @@
 - Endereço 
 - Anotações
 
----
+## Representante
 
-- Nome da mãe
-- CPF da mãe
-- RG da mãe
-- Contatos da mãe
-
----
-
-- Nome do pai
-- CPF do pai
-- RG do pai
-- Contatos do pai
+- Nome
+- CPF
+- RG
+- Contato
