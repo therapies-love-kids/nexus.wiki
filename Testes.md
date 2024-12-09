@@ -13,6 +13,7 @@
 | Convênio               | String       |
 | Número do convênio     | String       |
 | Anotações              | String       |
+| Observações            | String       |
 
 ## Representante
 
