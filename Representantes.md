@@ -2,7 +2,7 @@
 
 Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
-representante_id | INTEGER | PRIMARY KEY
+id | INTEGER | PRIMARY KEY
 nome | VARCHAR(50)
 cpf | VARCHAR(11) | UNIQUE
 rg | VARCHAR(7) | UNIQUE
