@@ -29,7 +29,7 @@ observacoes | String | Outras informações relevantes sobre o paciente vindas d
 
 | Nome | Tipo (Java) | Descrição
 | --- | --- | ---
-| paciente_id (FK) | Int |
+| fk_paciente_id (FK) | Int |
 | representante_id (FK) | Int |
 | tipo | Char | 'm' para mãe, 'p' para pai e 'o' para outro
 
