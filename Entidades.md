@@ -29,17 +29,17 @@ observacoes | String | Outras informações relevantes sobre o paciente vindas d
 
 | Nome | Tipo (Java) |
 | --- | --- |
-| paciente_id | Int |
-| representante_id | Int |
+| paciente_id (FK) | Int |
+| representante_id (FK) | Int |
 | tipo | Char |
 
 # Contrato
 
 | Nome | Tipo (Java) |
 | --- | --- |
-| id | Int |
-| paciente_id | Int |
-| representante_id | Int |
+| id (PK) | Int |
+| paciente_id (FK) | Int |
+| representante_id (FK) | Int |
 
 ![diagramas-nexus drawio](https://github.com/user-attachments/assets/82f7b886-8438-4fe3-b39f-1a051d31def2)
 
