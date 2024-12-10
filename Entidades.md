@@ -5,19 +5,9 @@
 > Os tipos dos dados mostrados correspondem àqueles das classes `@Model` Java. Para saber quais são os tipos dos dados mapeados em SQL, acesse [este link](https://www.geeksforgeeks.org/hibernate-types-of-mapping/).
 
 - [Pacientes](https://github.com/therapies-love-kids/nexus/wiki/Pacientes)
-- [Representante]()
-- [Vínculo]()
-- [Contrato]()
-
-# Representante
-
-Nome | Tipo | Restrições | Descrição
---- | --- | --- | ---
-id | Int | PRIMARY KEY
-nome | String |
-cpf | String | UNIQUE
-rg | String | UNIQUE
-contatos | String |
+- [Representantes](https://github.com/therapies-love-kids/nexus/wiki/Representantes)
+- [Vínculos]()
+- [Contratos]()
 
 # Vínculo
 
