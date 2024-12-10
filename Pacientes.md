@@ -9,9 +9,9 @@ data_nascimento | DATE | NOT NULL
 local_nascimento | VARCHAR(25)
 certidao_nascimento | VARCHAR(32) | UNIQUE
 cpf | VARCHAR(11) | UNIQUE
-cep | VARCHAR(8)
-endereco | VARCHAR(100)
 convenio | VARCHAR(25)
 numero_convenio | ???
+cep | VARCHAR(8)
+endereco | VARCHAR(100)
 anotacoes | VARCHAR(500) || Outras informações relevantes sobre o paciente vindas de fora
 observacoes | VARCHAR(500) || Outras informações relevantes sobre o paciente vindas de dentro
