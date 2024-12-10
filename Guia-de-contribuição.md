@@ -1,3 +1,15 @@
+# Instalação
+
+## Back-end
+
+Conforme descrito no artigo sobre a arquitetura do projeto, todo o ecossistema Nexus compartilha um único back-end, responsável por expor uma API RESTful.
+
+## Front-end
+
+### Recepção
+
+### RH
+
 # Commits
 
 ## Conteúdo
