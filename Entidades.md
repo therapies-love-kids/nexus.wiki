@@ -4,6 +4,11 @@
 > [!TIP]
 > Os tipos dos dados mostrados correspondem àqueles das classes `@Model` Java. Para saber quais são os tipos dos dados mapeados em SQL, acesse [este link](https://www.geeksforgeeks.org/hibernate-types-of-mapping/).
 
+- [Paciente]()
+- [Representante]()
+- [Vínculo]()
+- [Contrato]()
+
 # Paciente
 
 Atributo | Tipo | Restrições | Descrição
