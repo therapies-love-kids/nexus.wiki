@@ -1,2 +1,3 @@
 - [Home](https://github.com/therapies-love-kids/nexus/wiki)
+- [Guia de contribuição](https://github.com/therapies-love-kids/nexus/wiki/Guia-de-contribui%C3%A7%C3%A3o)
 - [Entidades](https://github.com/therapies-love-kids/nexus/wiki/Entidades)
