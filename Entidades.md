@@ -1,5 +1,8 @@
+> [!NOTE]
+> Todas as entidades possuem uma coluna `ativo`, do tipo `Boolean` e com as restrições `NOT NULL DEFAULT true`. Seu objetivo é possibilitar a ativação e inativação dos dados, tornando assim desnecessária, na maioria dos casos, a exclusão de registros.
+
 > [!TIP]
-> Os tipos dos dados mostrados correspondem àqueles das classes _Model_ Java. Para saber quais são os tipos dos dados mapeados em SQL, acesse [este link](https://www.geeksforgeeks.org/hibernate-types-of-mapping/).
+> Os tipos dos dados mostrados correspondem àqueles das classes `@Model` Java. Para saber quais são os tipos dos dados mapeados em SQL, acesse [este link](https://www.geeksforgeeks.org/hibernate-types-of-mapping/).
 
 # Paciente
 
