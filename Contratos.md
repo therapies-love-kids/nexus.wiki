@@ -3,5 +3,5 @@
 Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
 id | Int | PRIMARY KEY
-fk_paciente_id | Int | FOREIGN KEY
-fk_representante_id | Int | FOREIGN KEY
+paciente_id | Int | FOREIGN KEY
+representante_id | Int | FOREIGN KEY
