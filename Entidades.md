@@ -1,6 +1,9 @@
+> [!TIP]
+> Os tipos dos dados mostrados correspondem àqueles das classes _Model_ Java. Para saber quais são os tipos dos dados mapeados em SQL, acesse [este link](https://www.geeksforgeeks.org/hibernate-types-of-mapping/).
+
 # Paciente
 
-Atributo | Tipo (Java) | Restrições | Descrição
+Atributo | Tipo | Restrições | Descrição
 --- | --- | --- | ---
 id | Int | PRIMARY KEY
 nome | String | NOT NULL
@@ -17,7 +20,7 @@ observacoes | String || Outras informações relevantes sobre o paciente vindas 
 
 # Representante
 
-Nome | Tipo (Java) | Restrições | Descrição
+Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
 id | Int | PRIMARY KEY
 nome | String |
@@ -27,7 +30,7 @@ contatos | String |
 
 # Vínculo
 
-Nome | Tipo (Java) | Restrições | Descrição
+Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
 fk_paciente_id | Int | FOREIGN KEY, NOT NULL
 fk_representante_id | Int | FOREIGN KEY, NOT NULL
@@ -35,13 +38,12 @@ tipo | Char | NOT NULL | 'm' para mãe, 'p' para pai e 'o' para outro
 
 # Contrato
 
-Nome | Tipo (Java) | Restrições | Descrição
+Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
 id | Int | PRIMARY KEY
 fk_paciente_id | Int | FOREIGN KEY
 fk_representante_id | Int | FOREIGN KEY
 
 ![diagramas-nexus drawio](https://github.com/user-attachments/assets/82f7b886-8438-4fe3-b39f-1a051d31def2)
-
 
 - [Profissional](https://github.com/therapies-love-kids/nexus/wiki/Profissional)
