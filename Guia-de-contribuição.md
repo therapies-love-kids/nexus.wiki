@@ -31,9 +31,7 @@ Um commit sempre deverá pertencer a um dos quatro tipos seguintes:
 * `FIX` - Correção
 * `DEL` - Remoção
 
-É essencial que o tipo atribuído ao commit corresponda à natureza geral das alterações feitas, não podendo assim ser escolhido de maneira arbitrária.
-
-Para facilitar a leitura, é fundamental que o tipo do commit seja sempre escrito com todos os caracteres maiúsculos.
+O tipo atribuído ao commit deve sempre corresponder à natureza geral das alterações feitas, não podendo assim ser escolhido de maneira arbitrária. Caso haja dúvida quanto ao tipo do commit, consulte os exemplos mais abaixo ou peça ajuda, se possível, para outro contribuidor do projeto.
 
 ### Assuntos
 
@@ -45,3 +43,6 @@ Não é necessário seguir um estilo particular de escrita de assunto do commit,
 * Alteração dos dados exigidos durante o processo de registro de um novo usuário - `MOD: Dados exigidos na tela de registrar usuário`
 * Correção do redirecionamento no botão de voltar na tela de profissionais - `FIX: Redirecionamento na tela de profissionais`
 * Remoção de um componente antigo de tabela, já não mais utilizado - `DEL: Componente antigo de tabela`
+
+> [!IMPORTANT]
+> Para uma boa legibilidade, é fundamental que o tipo do commit seja sempre escrito em letras maiúsculas e que o assunto seja escrito de maneira normal.
