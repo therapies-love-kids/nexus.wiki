@@ -3,6 +3,7 @@
 Atributo | Tipo (Java) | Descrição
 --- | --- | ---
 id (PK) | Int |
+nome | String |
 sexo | Char | 'm' para masculino e 'f' para feminino
 data_nascimento | LocalDate |
 local_nascimento | String |
