@@ -27,11 +27,11 @@ observacoes | String | Outras informações relevantes sobre o paciente vindas d
 
 # Vínculo
 
-| Nome | Tipo (Java) |
-| --- | --- |
+| Nome | Tipo (Java) | Descrição
+| --- | --- | ---
 | paciente_id (FK) | Int |
 | representante_id (FK) | Int |
-| tipo | Char |
+| tipo | Char | 'm' para mãe, 'p' para pai e 'o' para outro
 
 # Contrato
 
