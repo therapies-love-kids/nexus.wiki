@@ -4,10 +4,10 @@
 > [!TIP]
 > Os tipos dos dados mostrados correspondem àqueles das classes `@Model` Java. Para saber quais são os tipos dos dados mapeados em SQL, acesse [este link](https://www.geeksforgeeks.org/hibernate-types-of-mapping/).
 
+- [Contratos](https://github.com/therapies-love-kids/nexus/wiki/Contratos)
 - [Pacientes](https://github.com/therapies-love-kids/nexus/wiki/Pacientes)
 - [Representantes](https://github.com/therapies-love-kids/nexus/wiki/Representantes)
 - [Vínculos](https://github.com/therapies-love-kids/nexus/wiki/Vínculos)
-- [Contratos](https://github.com/therapies-love-kids/nexus/wiki/Contratos)
 
 ![diagramas-nexus drawio](https://github.com/user-attachments/assets/82f7b886-8438-4fe3-b39f-1a051d31def2)
 
