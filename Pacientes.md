@@ -2,15 +2,16 @@
 
 Atributo | Tipo | Restrições | Descrição
 --- | --- | --- | ---
-paciente_id | Int | PRIMARY KEY
-nome | String | NOT NULL
-sexo | Char | NOT NULL | 'm' para masculino e 'f' para feminino
-data_nascimento | LocalDate | NOT NULL
-local_nascimento | String
-certidao_nascimento | String | UNIQUE
-cpf | String | UNIQUE
-endereco | String
-convenio | String
-numero_convenio | String
-anotacoes | String || Outras informações relevantes sobre o paciente vindas de fora
-observacoes | String || Outras informações relevantes sobre o paciente vindas de dentro
+paciente_id | INTEGER | PRIMARY KEY
+nome | VARCHAR(50) | NOT NULL
+sexo | CHAR(1) | NOT NULL | 'm' para masculino e 'f' para feminino
+data_nascimento | DATE | NOT NULL
+local_nascimento | VARCHAR(25)
+certidao_nascimento | VARCHAR(32) | UNIQUE
+cpf | VARCHAR(11) | UNIQUE
+cep | VARCHAR(8)
+endereco | VARCHAR(100)
+convenio | VARCHAR(25)
+numero_convenio | ???
+anotacoes | VARCHAR(500) || Outras informações relevantes sobre o paciente vindas de fora
+observacoes | VARCHAR(500) || Outras informações relevantes sobre o paciente vindas de dentro
