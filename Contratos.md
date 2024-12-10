@@ -2,6 +2,6 @@
 
 Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
-id | Int | PRIMARY KEY
-paciente_id | Int | FOREIGN KEY
-representante_id | Int | FOREIGN KEY
+id | INTEGER | PRIMARY KEY
+paciente_id | INTEGER | FOREIGN KEY
+representante_id | INTEGER | FOREIGN KEY
