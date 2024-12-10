@@ -1,6 +1,6 @@
 **Nome na base de dados:** `pacientes`
 
-Atributo | Tipo | Restrições | Descrição
+Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
 paciente_id | INTEGER | PRIMARY KEY
 nome | VARCHAR(50) | NOT NULL
