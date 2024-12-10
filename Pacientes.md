@@ -2,7 +2,7 @@
 
 Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
-paciente_id | INTEGER | PRIMARY KEY
+id | INTEGER | PRIMARY KEY
 nome | VARCHAR(50) | NOT NULL
 sexo | CHAR(1) | NOT NULL | 'm' para masculino e 'f' para feminino
 data_nascimento | DATE | NOT NULL
