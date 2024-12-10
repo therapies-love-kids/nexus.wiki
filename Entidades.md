@@ -6,24 +6,8 @@
 
 - [Pacientes](https://github.com/therapies-love-kids/nexus/wiki/Pacientes)
 - [Representantes](https://github.com/therapies-love-kids/nexus/wiki/Representantes)
-- [Vínculos]()
-- [Contratos]()
-
-# Vínculo
-
-Nome | Tipo | Restrições | Descrição
---- | --- | --- | ---
-fk_paciente_id | Int | FOREIGN KEY, NOT NULL
-fk_representante_id | Int | FOREIGN KEY, NOT NULL
-tipo | Char | NOT NULL | 'm' para mãe, 'p' para pai e 'o' para outro
-
-# Contrato
-
-Nome | Tipo | Restrições | Descrição
---- | --- | --- | ---
-id | Int | PRIMARY KEY
-fk_paciente_id | Int | FOREIGN KEY
-fk_representante_id | Int | FOREIGN KEY
+- [Vínculos](https://github.com/therapies-love-kids/nexus/wiki/Vínculos)
+- [Contratos](https://github.com/therapies-love-kids/nexus/wiki/Contratos)
 
 ![diagramas-nexus drawio](https://github.com/user-attachments/assets/82f7b886-8438-4fe3-b39f-1a051d31def2)
 
