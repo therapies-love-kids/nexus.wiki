@@ -3,7 +3,7 @@
 Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
 id | INTEGER | PRIMARY KEY
-nome | VARCHAR(50)
+nome | VARCHAR(64) | NOT NULL
 cpf | VARCHAR(11) | UNIQUE
-rg | VARCHAR(7) | UNIQUE
-contatos | VARCHAR(100)
+rg | VARCHAR(16)
+contatos | VARCHAR(128)
