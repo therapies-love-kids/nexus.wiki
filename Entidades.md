@@ -5,7 +5,4 @@
 - [Pacientes](https://github.com/therapies-love-kids/nexus/wiki/Pacientes)
 - [Representantes](https://github.com/therapies-love-kids/nexus/wiki/Representantes)
 - [Vínculos](https://github.com/therapies-love-kids/nexus/wiki/Vínculos)
-
-![diagramas-nexus drawio](https://github.com/user-attachments/assets/82f7b886-8438-4fe3-b39f-1a051d31def2)
-
 - [Profissional](https://github.com/therapies-love-kids/nexus/wiki/Profissional)
