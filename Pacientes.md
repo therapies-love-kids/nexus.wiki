@@ -9,7 +9,7 @@ data_nascimento | DATE | NOT NULL
 local_nascimento | VARCHAR(64)
 certidao_nascimento | VARCHAR(32) | UNIQUE
 cpf | VARCHAR(11) | UNIQUE
-nome_convenio | VARCHAR(64)
+convenio | VARCHAR(64)
 numero_convenio | VARCHAR(32)
 cep | VARCHAR(8)
 endereco | VARCHAR(128)
