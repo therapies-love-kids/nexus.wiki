@@ -4,4 +4,4 @@ Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
 paciente_id | INTEGER | FOREIGN KEY, NOT NULL
 representante_id | INTEGER | FOREIGN KEY, NOT NULL
-tipo | VARCHAR(5) | NOT NULL | Pode ser 'mae', 'pai' ou 'outro'
+tipo | VARCHAR(8) | NOT NULL | Pode ser 'Mãe', 'Pai' ou 'Outro'
