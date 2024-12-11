@@ -3,6 +3,6 @@
 Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
 id | INTEGER | PRIMARY KEY
-paciente_id | INTEGER | FOREIGN KEY
-representante_id | INTEGER | FOREIGN KEY
-tipo | VARCHAR(7) | | Pode ser 'publico' ou 'privado'
+paciente_id | INTEGER | FOREIGN KEY, NOT NULL
+representante_id | INTEGER | FOREIGN KEY, NOT NULL
+tipo | VARCHAR(16) | NOT NULL | Pode ser 'publico' ou 'particular'
