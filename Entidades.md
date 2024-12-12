@@ -1,5 +1,10 @@
-> [!NOTE]
-> Todas as entidades possuem uma coluna `ativo`, do tipo `Boolean` e com as restrições `NOT NULL DEFAULT true`. Seu objetivo é possibilitar a ativação e inativação dos dados, tornando assim desnecessária, na maioria dos casos, a exclusão de registros.
+Todas as entidades possuem três atributos em comum:
+
+Nome | Tipo | Restrições
+--- | --- | ---
+id | INTEGER | PRIMARY KEY
+ativo | BOOLEAN | NOT NULL DEFAULT true
+data_hora | TIMESTAMPTZ | DEFAULT CURRENT_TIMESTAMP
 
 - [Contrato](https://github.com/therapies-love-kids/nexus/wiki/Contrato)
 - [Paciente](https://github.com/therapies-love-kids/nexus/wiki/Paciente)
