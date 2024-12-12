@@ -14,7 +14,7 @@
 ## 2025
 
 ### Janeiro
-- [ ] Implementar o cadastro de pacientes dentro do sistema
+- [ ] Implementar toda a parte de cadastro de pacientes
   - [ ] Implementar uma versão inicial do NexusCore, contendo as entidades relacionadas ao processo
   - [ ] Implementar um módulo front-end para o processo
     - [ ] Implementar uma parte para a recepção
