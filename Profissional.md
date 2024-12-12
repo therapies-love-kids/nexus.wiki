@@ -2,7 +2,6 @@
 
 Nome | Nome (BD + Código) | Tipo
 -- | -- | --
-ID | id | Chave primária
 Nome | nome |  
 Data de nascimento | data_nascimento |  
 CPF | cpf |  
