@@ -1,4 +1,5 @@
 - [Início](https://github.com/therapies-love-kids/nexus/wiki)
+- [Roadmap](https://github.com/therapies-love-kids/nexus/wiki/Roadmap)
 - [Arquitetura]()
   - [NexusCore]()
     - [Entidades](https://github.com/therapies-love-kids/nexus/wiki/Entidades)
