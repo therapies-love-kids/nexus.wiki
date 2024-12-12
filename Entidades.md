@@ -1,4 +1,4 @@
-Todas as entidades possuem três atributos em comum:
+Todas as entidades compartilham os seguintes três atributos:
 
 Nome | Tipo | Restrições
 --- | --- | ---
