@@ -2,7 +2,7 @@
 
 Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
-codigo | VARCHAR(16) | UNIQUE | Gerado automaticamente, é uma espécie de "segundo ID", semelhante ao número de uma carteirinha, que segue o formato 'YYMMCCCC", onde YY é o ano de geração, MM o mês e CCCC o ID "real" do paciente, precedido por quantos zeros for necessário.
+codigo | VARCHAR(8) | UNIQUE | Gerado automaticamente, é uma espécie de "segundo ID", semelhante ao número de uma carteirinha, que segue o formato 'YYMMCCCC", onde YY é o ano de geração, MM o mês e CCCC o ID "real" do paciente, precedido por quantos zeros for necessário.
 nome | VARCHAR(64) | NOT NULL
 sexo | VARCHAR(16) | NOT NULL | Pode ser 'Masculino' ou 'Feminino'
 data_nascimento | DATE | NOT NULL
