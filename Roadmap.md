@@ -17,6 +17,6 @@
 - [ ] Implementar toda a parte de cadastro de pacientes
   - [ ] Implementar uma versão inicial do NexusCore, contendo as entidades relacionadas ao processo
   - [ ] Implementar um módulo front-end para o processo
-    - [ ] Implementar uma parte para a recepção
-    - [ ] Implementar uma parte para os especialistas/profissionais/médicos (termo padronizado a ser definido)
-    - [ ] Implementar uma parte para a televisão na sala de espera
+    - [ ] Implementar um componente para a recepção
+    - [ ] Implementar um componente para os especialistas/profissionais/médicos (termo padronizado a ser definido)
+    - [ ] Implementar um componente para a televisão na sala de espera
