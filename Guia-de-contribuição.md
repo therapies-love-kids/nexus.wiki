@@ -22,6 +22,9 @@ Todas as mensagens de commit devem seguir o seguinte formato:
 
 ```<tipo>: <assunto>```
 
+> [!IMPORTANT]
+> Para uma boa legibilidade, é fundamental que o tipo do commit seja sempre escrito em letras maiúsculas e que o assunto seja escrito de maneira convencional.
+
 ### Tipos
 
 Um commit sempre deverá pertencer a um dos quatro tipos seguintes:
@@ -35,7 +38,7 @@ O tipo atribuído ao commit deve sempre corresponder à natureza geral das alter
 
 ### Assuntos
 
-Não é necessário seguir um estilo particular de escrita de assunto do commit, mas é de grande importância que haja um esforço para que uma mensagem de commit seja sempre a mais curta possível, mantendo, todavia, a possibilidade de se reconhecer o que foi feito no commit a partir da própria mensagem, sem que seja necessário olhar as alterações no código.
+O assunto do commit deve ser sempre escrito em português, não sendo necessário seguir um estilo particular de escrita de assunto do commit. Entretanto, é de grande importância que haja um esforço para que uma mensagem de commit seja sempre a mais curta possível, ao mesmo tempo que mantém a possibilidade de se reconhecer o que foi feito no commit a partir da própria mensagem, sem que seja necessário olhar as alterações no código (esta última deve ser prioritária sobre o comprimento da mensagem).
 
 ### Exemplos
 
@@ -43,6 +46,3 @@ Não é necessário seguir um estilo particular de escrita de assunto do commit,
 * Alteração dos dados exigidos durante o processo de registro de um novo usuário - `MOD: Dados exigidos na tela de registrar usuário`
 * Correção do redirecionamento no botão de voltar na tela de profissionais - `FIX: Redirecionamento na tela de profissionais`
 * Remoção de um componente antigo de tabela, já não mais utilizado - `DEL: Componente antigo de tabela`
-
-> [!IMPORTANT]
-> Para uma boa legibilidade, é fundamental que o tipo do commit seja sempre escrito em letras maiúsculas e que o assunto seja escrito de maneira normal.
