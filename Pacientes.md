@@ -13,5 +13,5 @@ convenio | VARCHAR(32)
 numero_convenio | VARCHAR(32)
 cep | VARCHAR(8)
 endereco | VARCHAR(128)
-anotacoes | TEXT || Outras informações relevantes sobre o paciente vindas de fora
-observacoes | TEXT || Outras informações relevantes sobre o paciente vindas de dentro
+anotacoes | TEXT || Informações extras relevantes sobre o paciente vindas de fora
+observacoes | TEXT || Informações extras relevantes sobre o paciente vindas de dentro
