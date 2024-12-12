@@ -2,7 +2,6 @@
 
 Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
-id | INTEGER | PRIMARY KEY
 nome | VARCHAR(64) | NOT NULL
 sexo | VARCHAR(16) | NOT NULL | Pode ser 'Masculino' ou 'Feminino'
 data_nascimento | DATE | NOT NULL
