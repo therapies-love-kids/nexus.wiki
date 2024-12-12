@@ -11,6 +11,8 @@
   - [ ] 🏃 Definir as entidades envolvidas e seus atributos
   - [ ] 🏃 Mapear todo o processo em um ou mais fluxogramas
 
+## 2025
+
 ### Janeiro
 - [ ] Implementar o cadastro de pacientes dentro do sistema
   - [ ] Implementar uma versão inicial do NexusCore, contendo as entidades relacionadas ao processo
