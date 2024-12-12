@@ -1,7 +1,7 @@
 - [Início](https://github.com/therapies-love-kids/nexus/wiki)
 - [Arquitetura]()
   - [NexusCore]()
-    - [Entidades e Relacionamentos](https://github.com/therapies-love-kids/nexus/wiki/Entidades)
+    - [Entidades](https://github.com/therapies-love-kids/nexus/wiki/Entidades)
     - [API]()
   - [Módulos]()
 - [Guia de contribuição](https://github.com/therapies-love-kids/nexus/wiki/Guia-de-contribui%C3%A7%C3%A3o)
