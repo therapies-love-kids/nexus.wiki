@@ -4,7 +4,7 @@ Nome | Tipo | Restrições
 --- | --- | ---
 id | INTEGER | PRIMARY KEY
 ativo | BOOLEAN | NOT NULL DEFAULT true
-data_hora | TIMESTAMPTZ | DEFAULT CURRENT_TIMESTAMP
+data_hora_criacao | TIMESTAMPTZ | DEFAULT CURRENT_TIMESTAMP
 
 - [Contrato](https://github.com/therapies-love-kids/nexus/wiki/Contrato)
 - [Paciente](https://github.com/therapies-love-kids/nexus/wiki/Paciente)
