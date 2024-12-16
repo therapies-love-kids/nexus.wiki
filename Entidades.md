@@ -2,7 +2,7 @@ Todas as entidades compartilham os seguintes três atributos:
 
 Nome | Tipo | Restrições
 --- | --- | ---
-id | INTEGER | PRIMARY KEY
+id | LONG | PRIMARY KEY
 ativo | BOOLEAN | NOT NULL DEFAULT true
 data_hora_criacao | TIMESTAMPTZ | DEFAULT CURRENT_TIMESTAMP
 
