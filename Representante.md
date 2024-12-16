@@ -2,7 +2,7 @@
 
 Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
-estado_civil | VARCHAR(16) | NOT NULL | Pode ser "Solteiro", "Casado", "Separado", "Divorciado" ou "Viúvo"
+estado_civil | VARCHAR(16) | NOT NULL | Pode ser "Solteiro", "Casado", "Divorciado" ou "Viúvo"
 cpf | VARCHAR(16) | UNIQUE
 rg | VARCHAR(32) || Inclui também o órgão emissor (opcional)
 contatos | VARCHAR(128)
