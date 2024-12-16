@@ -3,7 +3,7 @@
 Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
 nome | VARCHAR(64) | NOT NULL
-nome_curo | VARCHAR(32)
+nome_curto | VARCHAR(32)
 sexo | VARCHAR(16) | NOT NULL | Pode ser 'Masculino' ou 'Feminino'
 data_nascimento | DATE | NOT NULL
 local_nascimento | VARCHAR(64)
