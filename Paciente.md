@@ -2,7 +2,7 @@
 
 Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
-codigo | VARCHAR(16) | NOT NULL, UNIQUE | Utilizado para facilitar a identificação do paciente, utiliza o formato 'UUUYYMMDDHHSSZZZ', onde UUU correspone à unidade onde foi cadastrado, YY o ano, MM o mês, DD o dia, HH a hora, SS o segundo e ZZZ o milissegundo
+codigo | VARCHAR(16) | NOT NULL, UNIQUE | Utilizado para facilitar a identificação do paciente, utiliza o formato 'UUUYYMMDDHHNNZ', onde UUU correspone à unidade onde foi cadastrado, YY o ano, MM o mês, DD o dia, HH a hora, NN o minuto e Z o dígito mais à esquerda do milissegundo
 nome | VARCHAR(64) | NOT NULL
 nome_curto | VARCHAR(32) | UNIQUE
 sexo | VARCHAR(16) | NOT NULL | Pode ser 'Masculino' ou 'Feminino'
