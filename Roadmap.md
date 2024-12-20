@@ -12,7 +12,7 @@
   - [ ] 🏃 Mapear o processo em um ou mais fluxogramas
 - [ ] 🏃 Implementar o cadastro de pacientes
   - [x] Implementar uma versão inicial do NexusCore, contendo as entidades relacionadas ao processo
-  - [ ] Implementar uma primeira versão do módulo front-end para a recepção, contendo tudo necessário para o processo
+  - [ ] 🏃 Implementar uma primeira versão do módulo front-end para a recepção, contendo tudo necessário para o processo
 
 ## 2025
 
