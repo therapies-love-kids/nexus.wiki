@@ -8,7 +8,7 @@ nome_curto | VARCHAR(32) | UNIQUE
 sexo | VARCHAR(16) | NOT NULL | Pode ser 'Masculino' ou 'Feminino'
 data_nascimento | DATE | NOT NULL
 local_nascimento | VARCHAR(64)
-certidao_nascimento | VARCHAR(32) | UNIQUE
+certidao_nascimento | VARCHAR(32)
 cpf | VARCHAR(16) | UNIQUE
 convenio | VARCHAR(32)
 numero_convenio | VARCHAR(32)
