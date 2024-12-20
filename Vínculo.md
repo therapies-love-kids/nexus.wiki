@@ -2,6 +2,6 @@
 
 Nome | Tipo | Restrições | Descrição
 --- | --- | --- | ---
-paciente_id | INTEGER | FOREIGN KEY, NOT NULL
-representante_id | INTEGER | FOREIGN KEY, NOT NULL
+paciente_id | LONG | FOREIGN KEY, NOT NULL
+representante_id | LONG | FOREIGN KEY, NOT NULL
 tipo | VARCHAR(8) | NOT NULL | Pode ser 'Mãe', 'Pai' ou 'Outro'
