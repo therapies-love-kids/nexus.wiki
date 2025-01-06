@@ -24,6 +24,8 @@ Todas as mensagens de commit devem seguir o seguinte formato:
 
 > [!IMPORTANT]
 > Para uma boa legibilidade, é fundamental que o tipo do commit seja sempre escrito em letras maiúsculas e que o assunto seja escrito de maneira convencional.
+> 
+> Exemplo: ```ADD: Botão de deletar```
 
 ### Tipos
 
