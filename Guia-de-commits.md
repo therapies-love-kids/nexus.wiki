@@ -1,5 +1,3 @@
-# Commits
-
 ## Conteúdo
 
 O ideal é que cada commit contenha modificações relacionadas a apenas um _assunto_, devendo-se assim evitar ao máximo a realização de commits com alterações não relacionadas entre si.
