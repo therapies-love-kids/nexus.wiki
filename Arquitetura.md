@@ -4,7 +4,7 @@ O ecossistema Nexus é formado pelo NexusCore, que corresponde ao back-end, e di
 
 O Nexus utiliza um banco de dados PostgreSQL, com o qual apenas o NexusCore se comunica diretamente.
 
-## NexusCore (back-end)
+## NexusCore
 
 O NexusCore é uma aplicação Spring Boot dividida em 3 camadas: Repository, Service e Controller. 
 
