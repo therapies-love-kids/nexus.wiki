@@ -1,5 +1,4 @@
 - [Início](https://github.com/therapies-love-kids/nexus/wiki)
 - [Arquitetura](https://github.com/therapies-love-kids/nexus/wiki/Arquitetura)
 - [Entidades](https://github.com/therapies-love-kids/nexus/wiki/Entidades)
-- [Guia de contribuição](https://github.com/therapies-love-kids/nexus/wiki/Guia-de-contribui%C3%A7%C3%A3o)
-  - [Commits](https://github.com/therapies-love-kids/nexus/wiki/Guia-de-contribui%C3%A7%C3%A3o#commits)
+- [Guia de contribuição](https://github.com/therapies-love-kids/nexus/wiki/Guia-de-commits)
