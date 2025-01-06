@@ -6,7 +6,7 @@ O Nexus utiliza um banco de dados PostgreSQL, com o qual apenas o NexusCore se c
 
 ## NexusCore (back-end)
 
-O NexusCore é uma aplicação Spring Boot dividida em 3 camadas: Repository, Service e Controller.
+O NexusCore é uma aplicação Spring Boot dividida em 3 camadas: Repository, Service e Controller. 
 
 ### Repository
 
@@ -23,3 +23,5 @@ Essa é a camada intermediária entre o cliente e a camada Service. Ela é respo
 ## Front-end
 
 O Nexus possui múltiplas aplicações front-end, chamados de "módulos", que se comunicam com o banco de dados por meio da API do NexusCore. Tratam-se, em princípio, de aplicações Web que podem ser acessadas apenas em uma rede interna, mas não há nada que realmente impeça que um módulo seja, por exemplo, uma aplicação standalone escrita em C#, desde que ele seja capaz de se comunicar com o back-end através da API.
+
+![Arquitetura](https://github.com/therapies-love-kids/nexus/blob/main/docs/arquitetura.png?raw=true)
