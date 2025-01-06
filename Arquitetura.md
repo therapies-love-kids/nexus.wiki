@@ -26,7 +26,7 @@ O Nexus possui múltiplas aplicações front-end, chamados de "módulos", que se
 
 ### Recepção
 
-O módulo da recepção é uma aplicação Web escrita em TypeScript utilizando o framework React juntamente com TailwindCSS, daisyUI .
+O módulo da recepção é uma aplicação Web escrita em TypeScript utilizando o framework React juntamente com TailwindCSS, daisyUI e outras ferramentas.
 
 ### RH
 
