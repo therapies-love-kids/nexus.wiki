@@ -1,4 +1,4 @@
-O ecossistema **Nexus** é formado pelo **NexusCore**, que corresponde ao back-end, e diversos módulos front-end que se comunicam com ele por meio de uma API.
+O ecossistema Nexus é formado pelo NexusCore, que corresponde ao back-end, e diversos módulos front-end que se comunicam com ele por meio de uma API.
 
 ## Banco de dados
 
