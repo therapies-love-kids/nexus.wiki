@@ -30,6 +30,6 @@ O módulo da recepção é uma aplicação Web escrita em TypeScript utilizando 
 
 ### RH
 
-O módulo da RH original é uma aplicação Web escrita em TypeScript utilizando os framework React e Electron.
+O módulo do RH original é uma aplicação Web escrita em TypeScript utilizando os framework React e Electron.
 
 ![Arquitetura](https://github.com/therapies-love-kids/nexus/blob/main/docs/arquitetura.png?raw=true)
